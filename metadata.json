@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản trị Nông nghiệp Thông minh",
+  "description": "Ứng dụng quản trị nông nghiệp tích hợp IoT, AI cảnh báo xâm nhập mặn và dự báo thiên tai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
